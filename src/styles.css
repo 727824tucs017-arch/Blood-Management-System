@@ -1,0 +1,203 @@
+:root {
+  --maroon: #6e1420;
+  --red: #a32d2d;
+  --navy: #2f3c7e;
+  --red-tint: #fbeaea;
+  --navy-tint: #eef0f8;
+  --text-dark: #2b1e1f;
+  --text-muted: #6b5c5d;
+  --border: #e5d9d9;
+  --success: #2e7d32;
+  --warning: #b26a00;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: #fafafa;
+  color: var(--text-dark);
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.demo-banner {
+  background: var(--navy-tint);
+  color: var(--navy);
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.app-title {
+  font-size: 32px;
+  margin: 0;
+  color: var(--maroon);
+}
+
+.app-subtitle {
+  color: var(--text-muted);
+  margin: 4px 0 1.5rem;
+}
+
+.role-toggle {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+.role-toggle button, .tab {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.role-toggle button.active {
+  border-color: var(--red);
+  color: var(--red);
+  font-weight: 600;
+}
+
+.tabs {
+  display: flex;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1rem;
+}
+.tab {
+  flex: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  padding-bottom: 8px;
+  color: var(--text-muted);
+}
+.tab.active {
+  border-bottom-color: var(--red);
+  color: var(--red);
+  font-weight: 600;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+
+.form { margin-bottom: 1.5rem; }
+.form-title { font-weight: 600; margin: 0 0 12px; }
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.form-grid input, .form-grid select {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+}
+.span-2 { grid-column: span 2; }
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+.checkbox-row input { width: auto; }
+
+button.primary {
+  background: var(--red);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+button.primary:disabled { opacity: 0.6; cursor: default; }
+
+.section-title { font-weight: 600; margin: 0 0 10px; }
+
+.stack { display: flex; flex-direction: column; gap: 10px; }
+
+.request-card { }
+.request-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.badges { display: flex; gap: 8px; flex-wrap: wrap; }
+.request-name { font-weight: 600; margin: 0 0 2px; }
+.request-action { display: flex; justify-content: flex-end; margin-top: 8px; }
+
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+.badge-accent { background: var(--navy-tint); color: var(--navy); font-family: monospace; }
+.badge-danger { background: #fcebeb; color: #a32d2d; }
+.badge-warning { background: #faeeda; color: #b26a00; }
+.badge-neutral { background: #f1efe8; color: var(--text-muted); }
+.badge-success { background: #eaf3de; color: var(--success); }
+
+.matched-donors {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-size: 12px;
+  background: #f1efe8;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.muted { color: var(--text-muted); }
+.small { font-size: 13px; }
+.success-text { color: var(--success); font-weight: 600; font-size: 13px; }
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.donor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.donor-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+.donor-name { font-weight: 600; margin: 0 0 2px; font-size: 14px; }
+
+@media (max-width: 520px) {
+  .form-grid, .donor-grid { grid-template-columns: 1fr; }
+  .span-2 { grid-column: span 1; }
+}
