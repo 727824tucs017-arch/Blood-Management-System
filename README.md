@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RaktSetu — blood donation connect app
 
 A starter codebase matching the v1 tech stack from the project plan: React
@@ -97,3 +98,6 @@ these rules so only the request's own creator can update its `status`, etc.
 - **City matching is a plain string match**, not real geolocation. Fine for
   a pilot in a few named cities; swap for geohash/PostGIS-based proximity
   search if you outgrow that.
+=======
+# Blood-Management-System
+>>>>>>> 0929be38c64390228135b12ce83e6b5bb2c790b8
